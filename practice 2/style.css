@@ -1,0 +1,28 @@
+div{
+
+
+    height:100px;
+    width:100px;
+    background-color: blue;
+    color:white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+
+.light{
+
+
+    background-color: white;
+    color: black;
+}
+
+.dark{
+
+    background-color: black;
+    color: white;
+}
+
